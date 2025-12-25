@@ -1,0 +1,4 @@
+<resources>
+
+    <string name="accessibility_service_description">Monk Mode needs this to detect when you open a distracting app.</string>
+</resources>
